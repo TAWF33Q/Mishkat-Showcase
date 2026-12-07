@@ -8,7 +8,7 @@
 **منظومة ويب عربية متكاملة لإدارة المدرسة: الطلاب، أولياء الأمور، المدرسون، الامتحانات والنتائج، المالية، وبوابة خاصة بولي الأمر.**<br>
 *A complete Arabic (RTL) web system to run a school — students, parents, teachers, exams and results, finance, and a dedicated parent portal.*
 
-![Arabic](https://img.shields.io/badge/واجهة-عربية%20RTL-2E9D6A?style=for-the-badge)
+![Arabic](https://img.shields.io/badge/Interface-Arabic%20RTL-2E9D6A?style=for-the-badge)
 ![Web](https://img.shields.io/badge/Web-Desktop%20%2B%20Mobile-1A73D9?style=for-the-badge)
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=nextdotjs)
 
